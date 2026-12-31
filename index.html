@@ -1,0 +1,92 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Sandalias de verano en Lima. Explora modelos y consulta pedidos por WhatsApp."><title>YOURSHOES | Sandalias de verano en Lima</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="#inicio" id="marca">YOURSHOES</a><nav><a href="#catalogo">Catálogo</a><a href="#comprar">Cómo comprar</a><a href="#carrito">Carrito <span id="cantidad">0</span></a></nav></header><main><section class="hero" id="inicio"><div><span class="eyebrow">Colección verano</span><h1>Sandalias para tus días favoritos</h1><p>Diseños frescos para acompañarte esta temporada. Explora nuestros modelos y arma tu pedido.</p><a class="btn" href="#catalogo">Ver colección ↓</a></div><img src="imagenes/rosa.png" alt="Sandalia rosa bebé con tira fruncida"></section><section class="section" id="catalogo"><div class="sectionhead"><div><span class="eyebrow">Nuestra selección</span><h2>Elige tu favorita</h2></div><p>Precio de lanzamiento · S/34.90 por par</p></div><div class="grid" id="productos"></div></section><section class="section" id="promociones">
+
+  <span class="eyebrow">OFERTAS ESPECIALES</span>
+
+  <h2>🎁 Promociones de verano</h2>
+
+  <h3>Delivery gratis hasta 3 km</h3>
+  <p>
+    Compra un par de sandalias y accede a
+    delivery gratis hasta 3 km desde nuestro
+    punto de despacho en el Rímac.
+  </p>
+
+  <h3>Delivery gratis hasta 5 km</h3>
+  <p>
+    Compra dos pares o más y accede a
+    delivery gratis hasta 5 km.
+  </p>
+
+  <h3>📍 Envíos a Lima Metropolitana</h3>
+  <p>
+    Para distancias mayores a 5 km,
+    el costo de delivery se cotiza según
+    la dirección de entrega.
+  </p>
+
+  <p>
+    *Promociones sujetas a cobertura
+    y confirmación por WhatsApp.
+  </p>
+
+</section><section class="section how" id="comprar"><span class="eyebrow">Compra fácil</span><h2>¿Cómo comprar?</h2><div class="steps"><p><b>01</b> Agrega tus sandalias al carrito.</p><p><b>02</b> Envía tu pedido por WhatsApp para confirmar disponibilidad y entrega en Lima.</p><p><b>03</b> Recibe los datos de Yape y paga solo después de confirmar el total.</p></div><p class="fine">El envío se cotiza por separado. La compra se confirma manualmente. No ingreses contraseñas ni datos bancarios en esta página.</p></section><section class="section cart" id="carrito"><span class="eyebrow">Tu selección</span><h2>Mi carrito</h2><div id="items" aria-live="polite">Tu carrito está vacío.</div><p class="total">Subtotal: <strong id="total">S/0.00</strong></p><p class="fine">El subtotal no incluye delivery. Se confirmará por WhatsApp.</p><div>
+  <label for="distrito">Distrito de entrega:</label>
+
+  <select id="distrito" required>
+    <option value="">Selecciona tu distrito</option>
+    <option value="Rímac">Rímac</option>
+    <option value="Cercado de Lima">Cercado de Lima</option>
+    <option value="San Juan de Lurigancho">San Juan de Lurigancho</option>
+    <option value="Los Olivos">Los Olivos</option>
+    <option value="Comas">Comas</option>
+    <option value="Independencia">Independencia</option>
+    <option value="San Martín de Porres">San Martín de Porres</option>
+    <option value="La Victoria">La Victoria</option>
+    <option value="Breña">Breña</option>
+    <option value="Jesús María">Jesús María</option>
+    <option value="Pueblo Libre">Pueblo Libre</option>
+    <option value="Lince">Lince</option>
+    <option value="San Miguel">San Miguel</option>
+    <option value="Magdalena del Mar">Magdalena del Mar</option>
+    <option value="Miraflores">Miraflores</option>
+    <option value="San Isidro">San Isidro</option>
+    <option value="Surco">Santiago de Surco</option>
+    <option value="Surquillo">Surquillo</option>
+    <option value="Barranco">Barranco</option>
+    <option value="Chorrillos">Chorrillos</option>
+    <option value="Villa El Salvador">Villa El Salvador</option>
+    <option value="Villa María del Triunfo">Villa María del Triunfo</option>
+    <option value="San Juan de Miraflores">San Juan de Miraflores</option>
+    <option value="Ate">Ate</option>
+    <option value="Santa Anita">Santa Anita</option>
+    <option value="El Agustino">El Agustino</option>
+    <option value="La Molina">La Molina</option>
+    <option value="San Borja">San Borja</option>
+    <option value="Otro distrito de Lima">Otro distrito de Lima</option>
+    </select>
+  <button type="button" id="calcularDelivery">
+  Calcular delivery
+</button>
+
+<p id="resultadoDelivery" aria-live="polite">
+  Ingresa tu dirección para consultar el delivery.
+</p><div>
+  <label for="direccion">Dirección de entrega:</label>
+
+  <input
+    type="text"
+    id="direccion"
+    placeholder="Ejemplo: Av. Abancay 123, Lima"
+    autocomplete="street-address"
+    required
+  >
+
+  <label for="referencia">Referencia (opcional):</label>
+
+  <input
+    type="text"
+    id="referencia"
+    placeholder="Ejemplo: Frente a una farmacia"
+  >
+</div></select>
+</div><button class="btn" id="pedir" type="button">Enviar pedido por WhatsApp</button><p class="fine" id="aviso" aria-live="polite"></p></section></main><footer><strong>YOURSHOES</strong><p>Sandalias de verano · Lima, Perú</p><p>Nombre, políticas y contacto personalizables antes de publicar.</p></footer><script src="script.js"></script></body></html>
